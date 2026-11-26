@@ -1,0 +1,20 @@
+{
+  "name": "eduplay/backend",
+  "description": "EduPlay Educational Multiplayer Gaming Platform - PHP 8.2+ REST API",
+  "type": "project",
+  "require": {
+    "php": ">=8.2",
+    "ext-pdo": "*",
+    "ext-json": "*",
+    "ext-mbstring": "*",
+    "ext-openssl": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "EduPlay\\": "src/"
+    }
+  },
+  "scripts": {
+    "test": "php tests/run_tests.php"
+  }
+}

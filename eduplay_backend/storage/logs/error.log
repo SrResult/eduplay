@@ -1,0 +1,31 @@
+[2026-11-26T15:25:23+00:00] Database connection failed. in /home/u653017429/domains/ocsdigital.in/public_html/eduplay_backend/src/Database.php:53
+[2026-11-26T15:25:26+00:00] Database connection failed. in /home/u653017429/domains/ocsdigital.in/public_html/eduplay_backend/src/Database.php:53
+[2026-11-26T15:25:27+00:00] Database connection failed. in /home/u653017429/domains/ocsdigital.in/public_html/eduplay_backend/src/Database.php:53
+[2026-11-26T15:25:46+00:00] Database connection failed. in /home/u653017429/domains/ocsdigital.in/public_html/eduplay_backend/src/Database.php:53
+[2026-11-26T15:25:57+00:00] Database connection failed. in /home/u653017429/domains/ocsdigital.in/public_html/eduplay_backend/src/Database.php:53
+[2026-11-26T15:27:25+00:00] Database connection failed. in /home/u653017429/domains/ocsdigital.in/public_html/eduplay_backend/src/Database.php:53
+[2026-11-26T15:28:14+00:00] Database connection failed. in /home/u653017429/domains/ocsdigital.in/public_html/eduplay_backend/src/Database.php:53
+[2026-11-26T15:34:11+00:00] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_by_user_id' in 'INSERT INTO' in /home/u653017429/domains/ocsdigital.in/public_html/eduplay_backend/src/Controllers/GameController.php:49
+[2026-11-26T15:37:34+00:00] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_by_user_id' in 'INSERT INTO' in /home/u653017429/domains/ocsdigital.in/public_html/eduplay_backend/src/Controllers/GameController.php:49
+[2026-11-26T15:37:38+00:00] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_by_user_id' in 'INSERT INTO' in /home/u653017429/domains/ocsdigital.in/public_html/eduplay_backend/src/Controllers/GameController.php:49
+[2026-11-26T15:39:10+00:00] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_by_user_id' in 'INSERT INTO' in /home/u653017429/domains/ocsdigital.in/public_html/eduplay_backend/src/Controllers/GameController.php:49
+[2026-11-26T15:39:13+00:00] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_by_user_id' in 'INSERT INTO' in /home/u653017429/domains/ocsdigital.in/public_html/eduplay_backend/src/Controllers/GameController.php:49
+[2026-11-26T15:39:13+00:00] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_by_user_id' in 'INSERT INTO' in /home/u653017429/domains/ocsdigital.in/public_html/eduplay_backend/src/Controllers/GameController.php:49
+[2026-11-26T15:42:23+00:00] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_by_user_id' in 'INSERT INTO' in /home/u653017429/domains/ocsdigital.in/public_html/eduplay_backend/src/Controllers/GameController.php:49
+[2026-11-26T15:42:25+00:00] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_by_user_id' in 'INSERT INTO' in /home/u653017429/domains/ocsdigital.in/public_html/eduplay_backend/src/Controllers/GameController.php:49
+[2026-11-26T15:43:12+00:00] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_by_user_id' in 'INSERT INTO' in /home/u653017429/domains/ocsdigital.in/public_html/eduplay_backend/src/Controllers/GameController.php:49
+[2026-11-26T15:43:16+00:00] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_by_user_id' in 'INSERT INTO' in /home/u653017429/domains/ocsdigital.in/public_html/eduplay_backend/src/Controllers/GameController.php:49
+[2026-11-26T15:43:18+00:00] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_by_user_id' in 'INSERT INTO' in /home/u653017429/domains/ocsdigital.in/public_html/eduplay_backend/src/Controllers/GameController.php:49
+[2026-11-26T15:43:18+00:00] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_by_user_id' in 'INSERT INTO' in /home/u653017429/domains/ocsdigital.in/public_html/eduplay_backend/src/Controllers/GameController.php:49
+[2026-11-26T15:43:19+00:00] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_by_user_id' in 'INSERT INTO' in /home/u653017429/domains/ocsdigital.in/public_html/eduplay_backend/src/Controllers/GameController.php:49
+[2026-11-26T15:43:19+00:00] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_by_user_id' in 'INSERT INTO' in /home/u653017429/domains/ocsdigital.in/public_html/eduplay_backend/src/Controllers/GameController.php:49
+[2026-11-26T15:43:19+00:00] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_by_user_id' in 'INSERT INTO' in /home/u653017429/domains/ocsdigital.in/public_html/eduplay_backend/src/Controllers/GameController.php:49
+[2026-11-26T15:43:19+00:00] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_by_user_id' in 'INSERT INTO' in /home/u653017429/domains/ocsdigital.in/public_html/eduplay_backend/src/Controllers/GameController.php:49
+[2026-11-26T15:43:20+00:00] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_by_user_id' in 'INSERT INTO' in /home/u653017429/domains/ocsdigital.in/public_html/eduplay_backend/src/Controllers/GameController.php:49
+[2026-11-26T15:43:20+00:00] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_by_user_id' in 'INSERT INTO' in /home/u653017429/domains/ocsdigital.in/public_html/eduplay_backend/src/Controllers/GameController.php:49
+[2026-11-26T15:43:28+00:00] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_by_user_id' in 'INSERT INTO' in /home/u653017429/domains/ocsdigital.in/public_html/eduplay_backend/src/Controllers/GameController.php:49
+[2026-11-26T15:43:31+00:00] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_by_user_id' in 'INSERT INTO' in /home/u653017429/domains/ocsdigital.in/public_html/eduplay_backend/src/Controllers/GameController.php:49
+[2026-11-26T15:43:31+00:00] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_by_user_id' in 'INSERT INTO' in /home/u653017429/domains/ocsdigital.in/public_html/eduplay_backend/src/Controllers/GameController.php:49
+[2026-11-26T15:43:32+00:00] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_by_user_id' in 'INSERT INTO' in /home/u653017429/domains/ocsdigital.in/public_html/eduplay_backend/src/Controllers/GameController.php:49
+[2026-11-26T16:05:46+00:00] Database connection failed. in /home/u653017429/domains/ocsdigital.in/public_html/eduplay_backend/src/Database.php:53
+[2026-11-26T16:05:54+00:00] Database connection failed. in /home/u653017429/domains/ocsdigital.in/public_html/eduplay_backend/src/Database.php:53
